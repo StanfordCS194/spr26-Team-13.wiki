@@ -1,0 +1,23 @@
+Welcome to the TrainAR homepage!
+
+<img width="384" height="256" alt="logov1194" src="https://github.com/user-attachments/assets/4633164e-d66f-435a-bc39-a8babec6aecf" />
+
+Theme Song - Harder, Better, Faster, Stronger - Daft Punk
+
+TrainAR is an all purpose AR glasses application to help you in your athletic pursuits from the gym to the trails. It can keep track of your workout or offer specialized insights in real time, all while keeping your favorite metrics in easy view. Forget bringing your phone to the gym or on your run, with TrainAR you can escape the constant need for your mobile device.
+
+Member | Skills | Personal Traits | Desired Growth | Weaknesses
+--- | --- | --- | --- | ---
+Alex Tindlund | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
+Callum Sherry | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, communication
+Chapman Peterson | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory
+Charlie Abowd | Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
+Gavin Sherry | Image processing, Characterization, measurement, Displays and optics, ProE, MatLAB, Labview | Strong opinions, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
+
+^^ everyone needs to fill out
+
+Communication Links:
+
+Link from homepage:
+
+
