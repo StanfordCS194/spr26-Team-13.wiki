@@ -16,8 +16,7 @@ Gavin Sherry | Image processing, Characterization, measurement, Displays and opt
 
 ^^ everyone needs to fill out
 
-Communication Links:
+Communication Links: Slack is 
 
-Link from homepage:
 
 
