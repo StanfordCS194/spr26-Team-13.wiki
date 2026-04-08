@@ -9,7 +9,7 @@ TrainAR is an all purpose AR glasses application to help you in your athletic pu
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Alex Tindlund | Customer discovery & research, product, AI/ML | Entrepreneurially driven, high initiative, strong communicator, goofy | Hardware/embedded systems | Hardware/electronics experience
-Callum Sherry | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, communication
+Callum Sherry | End-to-end system design, practical ML applications, data pipeline development, backend and API integration | Good iterator of implementations, dedicated | Frontend, working in larger groups | UX, logging of work and comments
 Chapman Petersen | AI, Machine Learning, Finance & Data Analysis, Enterprise Software | Competitive, detail-oriented, fast learner | UI Design, AR/XR development, Swift/mobile, hardware integration | Limited hardware/embedded systems experience
 Charlie Abowd | Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
 Gavin Sherry | Image processing, Characterization, measurement, Displays and optics, ProE, MatLAB, Labview | Strong opinions, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
