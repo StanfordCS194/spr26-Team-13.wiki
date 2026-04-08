@@ -18,12 +18,12 @@ Gavin Sherry | Image processing, Characterization, measurement, Displays and opt
 
 Communication Links: We communicate using Slack on the team-13-spring26 channel
 
-We can be reached at the following @stanford.edu emails
-alexbt
-csherry
-chap
-cabowd
-gsherry
+We can be reached at the following @stanford.edu emails:
+> alexbt
+> csherry
+> chap
+> cabowd
+> gsherry
 
 
 
