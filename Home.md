@@ -33,7 +33,6 @@ Chapman Petersen | AI, Machine Learning, Finance & Data Analysis, Enterprise Sof
 Charlie Abowd | Machine Learning, data analysis, backend development, systems integration | Collaborative, curious, detail-oriented | Frontend development, hardware integration, rapid prototyping | Embedded systems, UI/UX design
 Gavin Sherry | Image processing, characterization, performance analysis, displays and optics | Consistent, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
 
-^^ everyone needs to fill out
 
 Communication Links: We communicate using Slack on the team-13-spring26 channel
 
