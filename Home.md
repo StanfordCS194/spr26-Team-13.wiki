@@ -2,7 +2,7 @@ Welcome to the TrainAR homepage!
 
 <img width="384" height="256" alt="logov1194" src="https://github.com/user-attachments/assets/4633164e-d66f-435a-bc39-a8babec6aecf" />
 
-Theme Song - Harder, Better, Faster, Stronger - Daft Punk
+Theme Song: [Harder, Better, Faster, Stronger - Daft Punk](https://www.youtube.com/watch?v=yydNF8tuVmU&list=RDyydNF8tuVmU&start_radio=1)
 
 TrainAR is an all purpose AR glasses application to help you in your athletic pursuits from the gym to the trails. It can keep track of your workout or offer specialized insights in real time, all while keeping your favorite metrics in easy view. Forget bringing your phone to the gym or on your run, with TrainAR you can escape the constant need for your mobile device.
 
