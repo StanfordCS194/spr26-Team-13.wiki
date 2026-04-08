@@ -10,7 +10,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Alex Tindlund | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
 Callum Sherry | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, communication
-Chapman Petersen | AI, Machine Learning, Finance & Data Analysis, Enterprise Software | Competitive, detail-oriented, fast learner | AR/XR development, Swift/mobile, hardware integration | Limited hardware/embedded systems experience
+Chapman Petersen | AI, Machine Learning, Finance & Data Analysis, Enterprise Software | Competitive, detail-oriented, fast learner | UI Design, AR/XR development, Swift/mobile, hardware integration | Limited hardware/embedded systems experience
 Charlie Abowd | Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
 Gavin Sherry | Image processing, Characterization, measurement, Displays and optics, ProE, MatLAB, Labview | Strong opinions, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
 
