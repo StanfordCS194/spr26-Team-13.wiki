@@ -6,6 +6,12 @@ Theme Song: [Harder, Better, Faster, Stronger - Daft Punk](https://www.youtube.c
 
 TrainAR is an all purpose AR glasses application to help you in your athletic pursuits from the gym to the trails. It can keep track of your workout or offer specialized insights in real time, all while keeping your favorite metrics in easy view. Forget bringing your phone to the gym or on your run, with TrainAR you can escape the constant need for your mobile device.
 
+Meet the team!
+
+| Alex | Callum | Chapman | Charlie | Gavin |
+|------|--------|---------|---------|-------|
+| ![](alex.jpg) | ![](callum.jpg) | ![](chapman.jpg) | ![](charlie.jpg) | ![](gavin.jpg) |
+
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Alex Tindlund | Customer discovery & research, product, AI/ML | Entrepreneurially driven, high initiative, strong communicator, goofy | Hardware/embedded systems | Hardware/electronics experience
