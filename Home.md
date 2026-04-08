@@ -21,7 +21,7 @@ Meet the team!
 <td><img src="https://github.com/user-attachments/assets/69e719c0-4c0d-4169-ab9c-e843ad54a7ba" width="120"></td>
 <td><img src="chapman.jpg" width="120"></td>
 <td><img src="charlie.jpg" width="120"></td>
-<td><img src="<img width="1308" height="1963" alt="image" src="https://github.com/user-attachments/assets/b07bcbf6-c6e1-45e5-916a-73c839aeb1eb" />" width="120"></td>
+<td><img src="https://github.com/user-attachments/assets/b07bcbf6-c6e1-45e5-916a-73c839aeb1eb" width="120"></td>
 </tr>
 </table>
 
