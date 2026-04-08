@@ -30,7 +30,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Alex Tindlund | Customer discovery & research, product, AI/ML | Entrepreneurially driven, high initiative, strong communicator, goofy | Hardware/embedded systems | Hardware/electronics experience
 Callum Sherry | End-to-end system design, practical ML applications, data pipeline development, backend and API integration | Good iterator of implementations, dedicated | Frontend, working in larger groups | UX, logging of work and comments
 Chapman Petersen | AI, Machine Learning, Finance & Data Analysis, Enterprise Software | Competitive, detail-oriented, fast learner | UI Design, AR/XR development, Swift/mobile, hardware integration | Limited hardware/embedded systems experience
-Charlie Abowd | Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
+Charlie Abowd | Machine Learning, data analysis, backend development, systems integration | Collaborative, curious, detail-oriented | Frontend development, hardware integration, rapid prototyping | Embedded systems, UI/UX design
 Gavin Sherry | Image processing, characterization, performance analysis, displays and optics | Consistent, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
 
 ^^ everyone needs to fill out
