@@ -8,9 +8,22 @@ TrainAR is an all purpose AR glasses application to help you in your athletic pu
 
 Meet the team!
 
-| Alex | Callum | Chapman | Charlie | Gavin |
-|------|--------|---------|---------|-------|
-| ![](alex.jpg) | ![](callum.jpg) | ![](chapman.jpg) | ![](charlie.jpg) | ![](gavin.jpg) |
+<table>
+<tr>
+<th>Alex</th>
+<th>Callum</th>
+<th>Chapman</th>
+<th>Charlie</th>
+<th>Gavin</th>
+</tr>
+<tr>
+<td><img src="alex.jpg" width="120"></td>
+<td><img src="https://github.com/user-attachments/assets/69e719c0-4c0d-4169-ab9c-e843ad54a7ba" width="120"></td>
+<td><img src="chapman.jpg" width="120"></td>
+<td><img src="charlie.jpg" width="120"></td>
+<td><img src="gavin.jpg" width="120"></td>
+</tr>
+</table>
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
