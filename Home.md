@@ -17,7 +17,7 @@ Meet the team!
 <th>Gavin</th>
 </tr>
 <tr>
-<td><img src="alex.jpg" width="120"></td>
+<td><img src="https://github.com/user-attachments/assets/dbc7806a-4fae-4629-949a-f2486bddcee8" width="120"></td>
 <td><img src="https://github.com/user-attachments/assets/69e719c0-4c0d-4169-ab9c-e843ad54a7ba" width="120"></td>
 <td><img src="chapman.jpg" width="120"></td>
 <td><img src="charlie.jpg" width="120"></td>
