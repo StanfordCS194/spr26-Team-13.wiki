@@ -21,7 +21,7 @@ Meet the team!
 <td><img src="https://github.com/user-attachments/assets/69e719c0-4c0d-4169-ab9c-e843ad54a7ba" width="120"></td>
 <td><img src="chapman.jpg" width="120"></td>
 <td><img src="charlie.jpg" width="120"></td>
-<td><img src="gavin.jpg" width="120"></td>
+<td><img src="" width="120"></td>
 </tr>
 </table>
 
