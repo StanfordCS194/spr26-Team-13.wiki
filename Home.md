@@ -41,7 +41,7 @@ We can be reached at the following @stanford.edu emails:
 * csherry
 * chap
 * cabowd
-* gsherry
+* gsherry3
 
 
 
