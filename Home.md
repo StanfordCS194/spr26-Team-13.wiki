@@ -34,6 +34,8 @@ Charlie Abowd | Machine Learning, data analysis, backend development, systems in
 Gavin Sherry | Image processing, characterization, performance analysis, displays and optics | Consistent, Organized, Critical, Convergent thinker | Interface design | Does not do well in chaotic environments, Programming
 
 
+Link to working PRD: https://docs.google.com/document/d/1_MXm6QVYWskRiQWPX6dWUUPKl8mBzxsmlgpHeKjB3Z8/edit?usp=sharing
+
 Communication Links: We communicate using Slack on the team-13-spring26 channel
 
 We can be reached at the following @stanford.edu emails:
