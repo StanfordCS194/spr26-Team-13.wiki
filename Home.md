@@ -19,7 +19,7 @@ Meet the team!
 <tr>
 <td><img src="https://github.com/user-attachments/assets/dbc7806a-4fae-4629-949a-f2486bddcee8" width="120"></td>
 <td><img src="https://github.com/user-attachments/assets/69e719c0-4c0d-4169-ab9c-e843ad54a7ba" width="120"></td>
-<td><img src="chapman.jpg" width="120"></td>
+<td><img src="[chapman.jpg](https://raw.githubusercontent.com/StanfordCS194/spr26-Team-13/main/chapman.jpg)" width="120"></td>
 <td><img src="https://github.com/user-attachments/assets/c7a1420e-1db7-4011-acb3-a07cbca254a8" width="120"></td>
 <td><img src="https://github.com/user-attachments/assets/b07bcbf6-c6e1-45e5-916a-73c839aeb1eb" width="120"></td>
 </tr>
