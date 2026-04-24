@@ -122,4 +122,4 @@ Insight: Viable subscription model at low price point
 ---
 
 ## Full Dataset
-[Download CSV](../data/Gym_Workout_Tracking_Training_Experience_Survey.csv)
+[Download CSV](https://github.com/StanfordCS194/spr26-Team-13/blob/main/data/Gym_Workout_Tracking_Training_Experience_Survey.csv)
