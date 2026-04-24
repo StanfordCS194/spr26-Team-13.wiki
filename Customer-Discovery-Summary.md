@@ -1,3 +1,5 @@
+We determined that our primary user that we can work with is one who is serious about following a gym program. This way they can take full advantage of the available features. Here at Stanford, the most available population that fit this description was student-athletes.
+
 After sending out a google form to numerous athletes on various sports teams, we received this data regarding their current experience with lifting and willingness to try our product:
 
 # Gym Workout Tracking Survey Results
