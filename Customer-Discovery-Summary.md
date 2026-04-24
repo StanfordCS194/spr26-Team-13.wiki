@@ -126,5 +126,19 @@ Insight: Viable subscription model at low price point
 5. **High willingness to adopt immediately**
 
 ---
+### Customer Discovery Data (Gym Workflow Survey)
+
+| Timestamp | User Type | Gym Frequency | Structured Program | Tracking Method | Logging Frequency | Check Frequency | Biggest Frustration | Forget Sets/Weight? | Flow Disruption (1–5) | Post-Workout Logging Time | Desired Info | Form Feedback Method | Valuable Features | Concerns | Likelihood to Try (1–5) | Usage Frequency | Willingness to Pay |
+|----------|----------|--------------|-------------------|----------------|------------------|-----------------|---------------------|---------------------|----------------------|--------------------------|--------------|----------------------|------------------|----------|------------------------|------------------|---------------------|
+| 2026-04-22 22:44 | NCAA Athlete | Daily | Yes | Spreadsheet | Every exercise | Every few sets | Checking past workouts across spreadsheets | Occasionally | 3 | 3–5 min | Rest time, sets left, past weights | Coach, filming, mirrors | Auto tracking, rest timer, performance tracking | — | 4 | Most lifts | $5–10/mo |
+| 2026-04-23 23:01 | NCAA Athlete | 1–2x/week | Yes | No tracking | Rarely | Few times | — | Frequently | 4 | No logging | — | Coach, mirrors | Auto tracking, plan display, rest timer | — | 5 | — | $10+/mo |
+| 2026-04-24 00:17 | NCAA Athlete | 1–2x/week | Yes | No tracking | Every set | Every set | Not knowing proper movement | Never | 3 | 0–2 min | Rep count | Coach, mirrors | Auto tracking, plan display, AI form feedback | Too much work / distracting | 5 | Most lifts | $1–5/mo |
+| 2026-04-24 00:54 | NCAA Athlete | 1–2x/week | Yes | Notebook | Every exercise | Every few sets | Waiting for equipment | Occasionally | 4 | 0–2 min | Reps / tempo | Coach, mirrors | Auto tracking, plan display, rest timer | Accuracy concerns | 4 | Occasionally | $1–5/mo |
+| 2026-04-24 10:10 | NCAA Athlete | 1–2x/week | Yes | Spreadsheet | Rarely | Every few sets | — | Frequently | 3 | No logging | — | Coach, mirrors | Plan display, rest timer, AI form | — | 3 | Most lifts | $5–10/mo |
+| 2026-04-24 10:10 | NCAA Athlete | 1–2x/week | Yes | Notebook | After workout | Every set | Forgetting next exercise | Frequently | 5 | 0–2 min | Rep range, form | Coach, mirrors | Auto tracking, AI form, performance tracking | Privacy concerns | 4 | Most lifts | $5–10/mo |
+| 2026-04-24 10:11 | NCAA Athlete | 1–2x/week | Yes | Spreadsheet | Every set | Every set | Rechecking lift card repeatedly | Frequently | 5 | 6–10 min | Reps, exercise, rest timer | Coach, mirrors | Full feature set | Accuracy, filming others | 5 | Every lift | $10+/mo |
+| 2026-04-24 10:51 | NCAA Athlete | 1–2x/week | Yes | Spreadsheet | Rarely | Never | Forgetting next exercise | Occasionally | 3 | No logging | Next lift | Coach | Auto tracking | — | 4 | Most lifts | $0 |
+| 2026-04-24 12:15 | NCAA Athlete | 1–2x/week | Yes | No tracking | Rarely | Every few sets | Not knowing exercise order | Occasionally | 3 | No logging | Exercise visuals | Coach | Plan display | Would still check phone | 2 | Occasionally | $1–5/mo |
+| 2026-04-24 12:18 | NCAA Athlete | Daily | Yes | Notebook | Rarely | Every set | Timing + counting reps | Frequently | 5 | No logging | Sets, RPE, timing | Coach, mirrors | Auto tracking, plan display, rest timer | — | 5 | Most lifts | $1–5/mo |
 
 [Download CSV](https://raw.githubusercontent.com/StanfordCS194/spr26-Team-13/main/misc/Gym%20Workout%20Tracking%20%26%20Training%20Experience%20Survey.csv)
