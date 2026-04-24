@@ -146,4 +146,4 @@ Insight: Viable subscription model at low price point
 | 2026-04-24 12:47 | NCAA Athlete | 1–2x/week | Yes | Notebook | Every set | Every few sets | Losing lift card | Rarely | 3 | 3–5 min | Muscle fatigue | Coach, mirrors | Auto tracking, AI form, performance tracking | High-quality feedback | 4 | Most lifts | $10+/mo |
 | 2026-04-24 13:46 | NCAA Athlete | 1–2x/week | Yes | No tracking | Rarely | Every set | Keeping sheet with me | Frequently | 5 | No logging | Reps and sets | Coach | Plan display, rest timer, performance tracking | Accuracy concerns | 5 | Every lift | $1–5/mo |
 
-[Download CSV](https://raw.githubusercontent.com/StanfordCS194/spr26-Team-13/main/misc/Gym%20Workout%20Tracking%20%26%20Training%20Experience%20Survey.csv)
+[Download CSV](https://raw.githubusercontent.com/StanfordCS194/spr26-Team-13/main/misc/Gym%20Workout%20Tracking%20%26%20Training%20Experience%20Survey-2.csv)
