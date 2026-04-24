@@ -9,7 +9,7 @@ After sending out the google form to numerous athletes on various sports teams, 
 # Gym Workout Tracking Survey Results
 
 ## Overview
-- **Total respondents:** 10
+- **Total respondents:** 15
 - **Population:** 100% NCAA athletes
 - **Goal:** Understand pain points in workout tracking and demand for an AR-based solution
 
