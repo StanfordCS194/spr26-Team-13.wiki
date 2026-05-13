@@ -257,3 +257,6 @@ Following testing, we expect to:
 * Prioritize UI/UX fixes
 * Address critical reliability issues
 * Better understand the strongest aspects of our value proposition
+
+
+User Testing Google Form: https://docs.google.com/forms/d/e/1FAIpQLSdObyBxGpdTaAEpk9L4vIXCtOo_3vRVp3vxJpJvGymwKYAMzQ/viewform?usp=publish-editor
