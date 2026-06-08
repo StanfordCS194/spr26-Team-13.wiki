@@ -1,5 +1,7 @@
 Welcome to the TrainAR homepage!
 
+Link to June 5th Promo Video: https://youtu.be/7NAY3_bBHds
+
 <img width="384" height="256" alt="logov1194" src="https://github.com/user-attachments/assets/4633164e-d66f-435a-bc39-a8babec6aecf" />
 
 Theme Song: [Harder, Better, Faster, Stronger - Daft Punk](https://www.youtube.com/watch?v=yydNF8tuVmU&list=RDyydNF8tuVmU&start_radio=1)
