@@ -1,6 +1,6 @@
 Welcome to the TrainAR homepage!
 
-Link to June 5th Promo Video: https://youtu.be/7NAY3_bBHds
+Link to Promo Video: https://youtu.be/yT2mmSEp9_4
 
 <img width="384" height="256" alt="logov1194" src="https://github.com/user-attachments/assets/4633164e-d66f-435a-bc39-a8babec6aecf" />
 
