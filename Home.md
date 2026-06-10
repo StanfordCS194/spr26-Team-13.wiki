@@ -1,4 +1,6 @@
-Welcome to the TrainAR homepage!
+![alt](
+<img width="442" height="396" alt="Screenshot 2026-06-10 at 3 41 58 PM" src="https://github.com/user-attachments/assets/d701f1e3-360a-4ee3-a7be-cdb95fae3841" />
+rl)Welcome to the TrainAR homepage!
 
 Link to Promo Video: https://youtu.be/yT2mmSEp9_4
 
