@@ -2,6 +2,8 @@ Welcome to the TrainAR homepage!
 
 Link to Promo Video: https://youtu.be/yT2mmSEp9_4
 
+Shorts version: https://youtube.com/shorts/ceKpKXQMBsQ?feature=share
+
 <img width="384" height="256" alt="logov1194" src="https://github.com/user-attachments/assets/4633164e-d66f-435a-bc39-a8babec6aecf" />
 
 Theme Song: [Harder, Better, Faster, Stronger - Daft Punk](https://www.youtube.com/watch?v=yydNF8tuVmU&list=RDyydNF8tuVmU&start_radio=1)
