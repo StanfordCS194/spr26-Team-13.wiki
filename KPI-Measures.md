@@ -1,6 +1,6 @@
 # KPI Measurements
 
-## Initial KPI Measurements (Pilot User Testing, n = 5)
+## Initial KPI Measurements (Pilot User Testing, n = 11)
 
 | KPI | Measurement | Notes |
 |------|------|------|
