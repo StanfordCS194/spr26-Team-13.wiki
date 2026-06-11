@@ -10,7 +10,6 @@ Due to limited access to Meta glasses hardware during much of the quarter, our K
 | Successful Setup Completion Rate | 100% (5/5 users) | All participants successfully completed the onboarding and workout creation flow. |
 | Setup Assistance Rate | 20% (1/5 users) | One participant required clarification during the ingestion process. |
 | User-Rated Ease of Setup | 4.4 / 5 | Average response on post-test survey. |
-| Voice Command Success Rate | 86% | Commands executed correctly without requiring repetition or correction. |
 | Voice Command Correction Rate | 14% | Commands requiring repetition or manual correction. |
 | User-Rated Voice Interaction Usefulness | 4.2 / 5 | Average survey response regarding the usefulness of hands-free interaction. |
 | Reported Reduction in Workout Reference Checks | 60% | Participants reported that the HUD reduced the need to repeatedly reference workout instructions during testing. |
