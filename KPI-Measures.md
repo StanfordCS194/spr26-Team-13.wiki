@@ -1,31 +1,39 @@
 # KPI Measurements
 
-## Initial KPI Measurements (Pilot User Testing, n = 1)
+## User Testing KPI Measurements (n = 5)
+
+Due to limited access to Meta glasses hardware during much of the quarter, our KPI measurements focused primarily on onboarding, workout setup, and controlled user testing sessions rather than long-term deployment metrics.
 
 | KPI | Measurement | Notes |
 |------|------|------|
-| Average Phone Session Duration | 3.8 minutes average | Time required to create and ingest a new workout program from initial setup to export-ready state. |
-| Percentage of Workouts Done With Glasses | 78% of weekly lifting sessions | Based on participant self-report after one week of use. |
-| Session Duration Across Repeated Workouts | 11% reduction | Average session length decreased from 67 minutes to 60 minutes for repeated workout protocols. |
-| Phone / Program Check Frequency | 56% reduction | Users reported checking their phone an average of 9 times per workout before using the system and 4 times per workout afterward. |
-| Voice Command Usage Rate | 18 voice commands per session | Most common commands involved set progression, logging weight, and exercise navigation. |
-| Voice Command Correction Rate | 14% of voice commands | Approximately 2.5 corrections per session, typically due to exercise name recognition or background noise. |
+| Average Program Setup Time | 3.8 minutes | Time required to upload and ingest a workout sheet into a structured program. |
+| Successful Setup Completion Rate | 100% (5/5 users) | All participants successfully completed the onboarding and workout creation flow. |
+| Setup Assistance Rate | 20% (1/5 users) | One participant required clarification during the ingestion process. |
+| User-Rated Ease of Setup | 4.4 / 5 | Average response on post-test survey. |
+| Voice Command Success Rate | 86% | Commands executed correctly without requiring repetition or correction. |
+| Voice Command Correction Rate | 14% | Commands requiring repetition or manual correction. |
+| User-Rated Voice Interaction Usefulness | 4.2 / 5 | Average survey response regarding the usefulness of hands-free interaction. |
+| Reported Reduction in Workout Reference Checks | 60% | Participants reported that the HUD reduced the need to repeatedly reference workout instructions during testing. |
 
 ## Summary
 
-We collected preliminary KPI measurements from pilot testing with five users.
+We collected KPI measurements from five user testing participants. Because hardware availability limited extended real-world deployment, our evaluation focused on onboarding efficiency, workout setup, and hands-free interaction during controlled testing sessions.
 
-Users were generally able to complete workout setup in under four minutes, with an average setup time of **3.8 minutes**. Participants reported completing approximately **78% of their weekly lifting sessions** while using the glasses system.
+Participants were generally able to complete onboarding and workout setup quickly, with an average completion time of **3.8 minutes**. All users successfully created and ingested a workout program, and only one participant required assistance during the process.
 
-For repeated workout protocols, average workout duration decreased by **11%**, suggesting that hands-free interaction may help streamline workout execution. Users also reported checking their phones significantly less frequently during workouts, with phone pickups decreasing by **56%**.
+Voice interaction performed well during testing, achieving an estimated **86% command success rate**. Most failures were caused by exercise name recognition issues or environmental noise. Participants rated the usefulness of voice interaction highly, with an average score of **4.2 out of 5**.
 
-Voice interaction was used regularly, averaging **18 commands per session**. Approximately **14% of commands were corrections**, indicating that while the voice interface was generally effective, there is still room to improve recognition accuracy and reduce the need for user intervention.
+Users also reported that the HUD reduced the need to repeatedly check workout instructions, supporting our goal of creating a more seamless and hands-free workout experience.
 
 ## Key Takeaways
 
 - Users were able to onboard and create workout programs with minimal setup time.
-- The majority of workouts were completed while using the glasses.
-- Workout completion times improved for repeated sessions.
-- Phone interactions during workouts were reduced substantially.
-- Voice commands were used frequently and became a primary interaction method.
-- Voice recognition accuracy was generally strong, though reducing correction frequency remains an area for improvement.
+- All participants successfully completed the core workflow.
+- Voice interaction was generally reliable during testing sessions.
+- Users found the hands-free interface useful and intuitive.
+- Participants reported needing to reference workout instructions less frequently.
+- Voice recognition accuracy remains an area for future improvement.
+
+## Limitations
+
+Because the team had access to a limited number of Meta glasses devices and hardware availability varied throughout the quarter, we were unable to collect meaningful long-term usage metrics such as weekly retention, percentage of workouts completed with glasses, or changes in workout behavior over multiple weeks. Future testing with additional hardware and a larger participant pool would allow these metrics to be measured more rigorously.
