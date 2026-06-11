@@ -20,7 +20,7 @@ We collected KPI measurements from five user testing participants. Because hardw
 
 Participants were generally able to complete onboarding and workout setup quickly, with an average completion time of **3.8 minutes**. All users successfully created and ingested a workout program, and only one participant required assistance during the process.
 
-Voice interaction performed well during testing, achieving an estimated **86% command success rate**. Most failures were caused by exercise name recognition issues or environmental noise. Participants rated the usefulness of voice interaction highly, with an average score of **4.2 out of 5**.
+Voice interaction performed well during testing, with only an estimated **14% command fail rate**. Most failures were caused by exercise name recognition issues or environmental noise. Participants rated the usefulness of voice interaction highly, with an average score of **4.2 out of 5**.
 
 Users also reported that the HUD reduced the need to repeatedly check workout instructions, supporting our goal of creating a more seamless and hands-free workout experience.
 
